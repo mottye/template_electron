@@ -1,0 +1,28 @@
+appId: com.{{PROJECT_NAME}}.app
+productName: {{PROJECT_NAME}}
+directories:
+  output: dist
+files:
+  - src/**/*
+  - package.json
+mac:
+  category: public.app-category.productivity
+  icon: src/renderer/assets/icons/icon.icns
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+win:
+  icon: src/renderer/assets/icons/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+linux:
+  icon: src/renderer/assets/icons/icon.png
+  target:
+    - target: AppImage
+      arch:
+        - x64
+

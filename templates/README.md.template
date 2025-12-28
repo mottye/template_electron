@@ -1,0 +1,67 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_DESCRIPTION}}
+
+## セットアップ
+
+```bash
+# 依存関係をインストール
+pnpm install
+
+# アプリを起動（開発モード：DevTools自動起動、ホットリロード有効）
+pnpm start
+# または
+pnpm dev
+
+# 本番モードで起動（DevToolsなし）
+pnpm prod
+```
+
+## 開発
+
+```bash
+# 開発モードで起動（DevToolsが自動で開く）
+pnpm dev
+
+# コードフォーマット
+pnpm format
+
+# リンター実行
+pnpm lint
+
+# リンター自動修正
+pnpm lint:fix
+```
+
+## ビルド
+
+```bash
+# 全プラットフォーム用にビルド
+pnpm build
+
+# macOS用のみ
+pnpm build:mac
+
+# Windows用のみ
+pnpm build:win
+
+# Linux用のみ
+pnpm build:linux
+```
+
+## プロジェクト構成
+
+```
+{{PROJECT_NAME}}/
+├── src/
+│   ├── main/              # メインプロセス
+│   ├── renderer/          # レンダラープロセス
+│   └── shared/            # 共通
+├── dist/                  # ビルド出力
+└── package.json
+```
+
+## ライセンス
+
+MIT
+

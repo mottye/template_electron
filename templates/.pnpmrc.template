@@ -1,0 +1,12 @@
+# pnpm設定ファイル
+
+# 自動インストールピア依存関係
+auto-install-peers=true
+
+# 厳密なピア依存関係
+strict-peer-dependencies=false
+
+# ビルドスクリプトを許可（Electronなどに必要）
+ignore-scripts=false
+only-built-dependencies=electron
+
