@@ -40,3 +40,6 @@ logs/
 # Git Submodules (submodulesフォルダ自体は追跡、中身はsubmoduleで管理)
 # submodules/electron-common/
 
+# Requirements (要件定義ファイル)
+requirements/
+
